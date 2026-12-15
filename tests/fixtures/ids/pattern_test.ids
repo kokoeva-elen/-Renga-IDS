@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <info><title>PoC House.ifc</title></info>
+  <specifications>
+    <specification name="S1 Стены: Pset_WallCommon.FireRating заполнен" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCLABEL"><propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet><baseName><simpleValue>FireRating</simpleValue></baseName></property></requirements>
+    </specification>
+    <specification name="S2 Двери: Tag (марка) заполнен" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCDOOR</simpleValue></name></entity></applicability>
+      <requirements><attribute><name><simpleValue>Tag</simpleValue></name><value><xs:restriction base="xs:string"><xs:pattern value="(?:1|2|3)"/></xs:restriction></value></attribute></requirements>
+    </specification>
+    <specification name="S3 Стены: есть классификация" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
+      <requirements><classification><system><xs:restriction base="xs:string"><xs:pattern value=".*"/></xs:restriction></system></classification></requirements>
+    </specification>
+    <specification name="S4 Стены и плиты: материал задан" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><xs:restriction base="xs:string"><xs:enumeration value="IFCWALL"/><xs:enumeration value="IFCSLAB"/></xs:restriction></name></entity></applicability>
+      <requirements><material/></requirements>
+    </specification>
+    <specification name="S5 Колонны: в этаже" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCCOLUMN</simpleValue></name></entity></applicability>
+      <requirements><partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE"><entity><name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name></entity></partOf></requirements>
+    </specification>
+    <specification name="S6 Плиты: PredefinedType FLOOR" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSLAB</simpleValue></name></entity></applicability>
+      <requirements><entity><name><simpleValue>IFCSLAB</simpleValue></name><predefinedType><simpleValue>FLOOR</simpleValue></predefinedType></entity></requirements>
+    </specification>
+    <specification name="S7 Стены: толщина 100..500 мм (Qto Width, SI)" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCLENGTHMEASURE"><propertySet><simpleValue>Qto_WallBaseQuantities</simpleValue></propertySet><baseName><simpleValue>Width</simpleValue></baseName><value><xs:restriction base="xs:double"><xs:minInclusive value="0.1"/><xs:maxInclusive value="0.5"/></xs:restriction></value></property></requirements>
+    </specification>
+    <specification name="S8 Запрещены IfcBuildingElementProxy" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="0"><entity><name><simpleValue>IFCBUILDINGELEMENTPROXY</simpleValue></name></entity></applicability>
+    </specification>
+  </specifications>
+</ids>

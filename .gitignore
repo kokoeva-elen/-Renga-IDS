@@ -1,0 +1,17 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+artifacts/
+*.user
+*.suo
+*.pdb
+*.log
+*.pfx
+.env
+.env.*
+lib/*
+!lib/README.md
+tests/fixtures/ids/AGR_AR_v9.ids
+tests/fixtures/models/House.json
+tests/fixtures/mapping/agr_russet_sample.json
+tests/fixtures/mapping/export_*.json

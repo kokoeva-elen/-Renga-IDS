@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RengaPlugin>
+  <Name>Renga IDS Checker</Name>
+  <Version>0.2.0.0</Version>
+  <Copyright>© 2026</Copyright>
+  <RequiredAPIVersion>2.46</RequiredAPIVersion>
+  <PluginFilename>RengaIdsChecker.dll</PluginFilename>
+  <Vendor>RengaIdsChecker</Vendor>
+  <PluginType>Net8</PluginType>
+</RengaPlugin>
